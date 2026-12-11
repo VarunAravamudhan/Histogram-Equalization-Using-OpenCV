@@ -192,7 +192,7 @@ plt.hist(v_eq.ravel(), 256, [0, 256], color='gray')
 plt.title('Enhanced V-Channel Histogram')
 
 plt.tight_layout()
-plt.show()<img width="1472" height="387" alt="Screenshot 2026-11-17 085944" src="https://github.com/user-attachments/assets/b5e7d054-1413-471e-9609-fe967ed9724e" />
+plt.show()
 
 ```
 
